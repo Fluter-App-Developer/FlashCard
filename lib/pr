@@ -1,0 +1,65 @@
+import 'package:flutter/material.dart';
+
+class Lawspage extends StatelessWidget {
+  const Lawspage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      child: Scaffold(
+        body: Container(
+          decoration: const BoxDecoration(
+            gradient: RadialGradient(
+              center: Alignment(0.0, -1.2), // move the circle up
+              radius: 1.0, // how far the gradient spreads
+              colors: [
+                Color.fromARGB(255, 129, 99, 9),
+                Color.fromARGB(255, 49, 38, 4),
+                Colors.black,
+              ],
+              stops: [0.0, 0.4, 1.0],
+            ),
+          ),
+          child: SingleChildScrollView(
+            child: Column(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(top: 30, left: 10, right: 10),
+                  child: Row(
+                    children: [
+                      Image.asset(
+                        "assets/images/ebooklogo.png",
+                        height: 80,
+                        width: 80,
+                      ),
+                      const SizedBox(width: 15),
+                      Expanded(
+                        child: Text(
+                          "THE 48 LAWS OF \n DIVINE POWER",
+                          style: const TextStyle(
+                            wordSpacing: 7,
+                            letterSpacing: 2,
+                            fontSize: 20,
+                            color: Color(0xffCEA52F),
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      IconButton(
+                        onPressed: () {
+                          // TODO: Settings action
+                        },
+                        icon: const Icon(Icons.settings),
+                        color: const Color(0xffCEA52F),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

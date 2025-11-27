@@ -1,0 +1,43 @@
+version: 1.0.0
+workflows:
+  ios-build-upload:
+    name: iOS Build & Upload
+    environment:
+      flutter: stable
+      xcode: latest
+    triggers:
+      onCommit:
+        branchPatterns:
+          - pattern: main
+            type: include
+    actions:
+      - name: Install Flutter Dependencies
+        tool: flutter
+        script: |
+          flutter pub get
+
+      - name: Build iOS App
+        tool: flutter
+        script: |
+          flutter build ios --release --no-codesign
+
+      - name: Archive with Xcode
+        tool: xcodebuild
+        script: |
+          xcodebuild -workspace ios/Runner.xcworkspace \
+            -scheme Runner \
+            -sdk iphoneos \
+            -configuration Release \
+            archive \
+            -archivePath build/Runner.xcarchive
+
+      - name: Upload to App Store Connect
+        tool: xcodebuild
+        script: |
+          xcodebuild -exportArchive \
+            -archivePath build/Runner.xcarchive \
+            -exportOptionsPlist ios/exportOptions.plist \
+            -exportPath build/output
+
+    artifacts:
+      - build/output/*.ipa

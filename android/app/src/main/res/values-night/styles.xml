@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ✅ Splash screen / launch screen theme (Dark Mode) -->
+    <style name="LaunchTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Show the splash screen image -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+
+    <!-- ✅ Normal runtime theme for dark mode -->
+    <style name="NormalTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+
+        <!-- Prevent dark overlay issues with Stripe views -->
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+</resources>

@@ -1,0 +1,80 @@
+# -----------------------------
+# Miscellaneous
+# -----------------------------
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# -----------------------------
+# IntelliJ / Android Studio
+# -----------------------------
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# -----------------------------
+# VS Code
+# -----------------------------
+.vscode/
+
+# -----------------------------
+# Flutter / Dart / Pub
+# -----------------------------
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# -----------------------------
+# iOS / Xcode
+# -----------------------------
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/build/
+ios/DerivedData/
+*.lock
+
+# -----------------------------
+# Android build outputs
+# -----------------------------
+android/.gradle/
+android/app/build/
+android/build/
+android/captures/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# -----------------------------
+# Generated APK / AAB / Keystore
+# -----------------------------
+*.apk
+*.aab
+*.keystore
+
+# -----------------------------
+# Symbolication / Obfuscation / Intermediate files
+# -----------------------------
+app.*.symbols
+app.*.map.json
+*.dex
+*.jar
+*.war
+*.ear
+*.hprof

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "80581605983",
+    "project_id": "e-book-972c1",
+    "storage_bucket": "e-book-972c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:80581605983:android:aa0323e1a91fea7c61f9ea",
+        "android_client_info": {
+          "package_name": "com.mds.ebook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC92Vz-DYIsZeD8O6QLCq8v2w35I95AH5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
